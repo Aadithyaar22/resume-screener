@@ -191,9 +191,3 @@ No `LANGCHAIN_TRACING_V2=true` → no traces. Keep it on.
 - **Weighted rubric** in scoring prompt so the model shows its arithmetic
 
 ---
-
-<div align="center">
-
-Built for Innomatics Research Labs · Data Science Internship · 2026
-
-</div>
